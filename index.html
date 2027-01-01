@@ -1,7 +1,8 @@
-<!DOCTYPE html>
+
+      <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="UTF-8" 
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>App Idiomas — Macedônio (Trilha &amp; Cenários)</title>
   <style>
@@ -90,7 +91,6 @@
       border-radius: 99px;
     }
 
-    /* Top Bar */
     .top-bar {
       display: flex;
       align-items: center;
@@ -156,7 +156,6 @@
       height: 24px;
     }
 
-    /* Section Header & Mode Toggle */
     .header-row {
       display: flex;
       align-items: center;
@@ -197,7 +196,6 @@
       color: var(--lime-primary);
     }
 
-    /* Featured Card */
     .featured-card {
       background: var(--card-surface);
       border: 1.5px solid var(--lime-primary);
@@ -272,7 +270,6 @@
       transition: width 0.3s ease;
     }
 
-    /* Scenario Banner inside Featured Card */
     .scenario-thumb {
       position: relative;
       border-radius: 14px;
@@ -332,7 +329,6 @@
       transform: scale(0.98);
     }
 
-    /* Sinuous Path */
     .path-list {
       display: flex;
       flex-direction: column;
@@ -444,7 +440,6 @@
       display: block;
     }
 
-    /* Fixed Bottom CTA above Nav */
     .floating-cta-wrap {
       position: absolute;
       left: 0;
@@ -478,7 +473,6 @@
       transform: scale(0.985);
     }
 
-    /* Bottom Navigation */
     .bottom-nav {
       height: 66px;
       background: var(--bg-secondary);
@@ -523,7 +517,6 @@
       background: var(--lime-container);
     }
 
-    /* Lesson Screen */
     .lesson-header {
       padding: 12px 16px 8px;
       display: flex;
@@ -767,7 +760,6 @@
       cursor: not-allowed;
     }
 
-    /* Bakery Scenario Screen (Skopje) */
     .scenario-topbar {
       display: flex;
       align-items: center;
@@ -920,4 +912,16 @@
       margin-top: 12px;
       display: flex;
       align-items: center;
-      
+      gap: 10px;
+    }
+
+    .inline-scrubber input[type="range"],
+    .bottom-scrubber input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      flex: 1;
+      height: 5px;
+      border-radius: 99px;
+      background: var(--card-border);
+      outline: none;
+   
